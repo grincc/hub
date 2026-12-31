@@ -21,7 +21,8 @@
 
 
 ## Exchanges
-[Tradeogre](https://tradeogre.com/exchange/BTC-GRIN) 
+~~[Tradeogre](https://tradeogre.com/exchange/BTC-GRIN)~~
+- ⚠️Funds confiscated nu Candian police or exit scam
 - No KYC
 - Slatepack Method
 - Deposit-Withdrawal is supported.
@@ -32,8 +33,16 @@
 - TOR Method ***
 - Not available for EU/USA Citizens
 
- 
+~~[NonLogs](https://nonlogs.io/)~~
+-⚠️ funds cannot be withdrawn, possible exit scam
+- Slatepack Method
 
+[NoirTrade](https://noirtrade.com/)
+- Not verified, use at your own risk
+
+[OrkoSwap](https://orkoswap.io/)
+- Not verified, use at your own risk
+- Spot exchange for among others BTC and Grin
  
 [Bisq](https://bisq.network/) 
 - No KYC
