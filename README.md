@@ -7,9 +7,13 @@
 **Grin Community Council site:** - https://grincc.mw/ <br />
 **Grin Community Council Github** - https://github.com/grincc/ <br />
 **Grin Hub, links, exchanges, tools, everything** - https://github.com/grincc/hub <br />
+**World.grin node and ecosystem overview Dashboard** - https://world.grin.money <br />
 **BitcoinTalk Ann** - https://bitcointalk.org/index.php?topic=5090427.0 <br />
 **Wallet List** - https://github.com/mimblewimble/docs/wiki/Community-projects#wallets <br />
 **GRIM GUI wallet** - https://gri.mw/  <br />
+**Goblin wallet** - https://goblin.st/ <br />
+**Grinffindor, open tools, faucets etc.** - https://grinffindor.org/ <br />
+**GrinFail DNS seed liveliness checker** - https://grin.fail/ <br />
 **Grin 'original' wallet user guide** - https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide <br /> 
 **Grin Explorer:** -  https://github.com/mimblewimble/grin-explorer <br />
 **Grincoin Explorer:** - https://grincoin.org/  [[github](https://github.com/aglkm/grin-explorer)] <br />
@@ -21,8 +25,8 @@
 **List of Exchanges and Miner distributors**
 ------------------------------------------------------------------------------------------------
 **Exchanges & mining pools** - https://github.com/grincc/hub/blob/main/mining-exchanges.md <br />
-**How to mine with G1 Mini:**- https://forum.grin.mw/t/how-to-mine-grin-with-g1-mini-steps/9796 <br />
-**SOLO Mining Private Pool Guide:** - https://forum.grin.mw/t/solo-mining-private-pool-guide/10462 <br />
+**How to mine with G1 Mini**- https://forum.grin.mw/t/how-to-mine-grin-with-g1-mini-steps/9796 <br />
+**SOLO Mining Private Pool Guide** - https://forum.grin.mw/t/solo-mining-private-pool-guide/10462 <br />
 
 
 **Grin-Resources:**
@@ -43,18 +47,26 @@
 **Grinbux, web traffic exchange, get free ツ by viewing ads** - https://grinbux.com/ <br />
 **OnlyGrins, win ツ lottery** - https://onlygrins.com/ <br />
 ~~**Knockturn-Allee** payment processor - https://github.com/cyclefortytwo/knockturn-allee~~ (2019, not maintained)
-**Grin (BTCPay) Bridge for WooCommerce** -  https://github.com/2ro/grin-btcpay-woocommerce (2016, maintained but might need more testing)
+**Magic market, buy or sell items for grin** - https://magick.market/  <br />
+**OnlyGrins, win ツ lottery** - https://onlygrins.com/ <br />
+**Grin (BTCPay) Bridge for WooCommerce** -  https://github.com/2ro/grin-btcpay-woocommerce (2016, maintained but might need more testing)  <br />
+**OnlyGrins, win ツ lottery** - https://onlygrins.com/ <br />
+**Goblin Pay, self hosted payment provider** - https://goblin.st/pay/  <br />
+**OnlyGrins, win ツ lottery** - https://onlygrins.com/ <br />
+**Eranos, crowdfunding platform using grin** - https://www.eranos.fund/
 
 
 **More Social Media channels**
 ------------------------------------------------------------------------------------------------
 
-**KeyBase - Goverance and technical discussions:** - https://keybase.io/team/grincoin <br />
+**KeyBase - Governance and technical discussions:** - https://keybase.io/team/grincoin <br />
 **Grin Telegram community** - https://t.me/grinprivacy <br />
 **Grin community SimpleX server** - smp://O4SFdESc4kURMNYKc5uDS06p2oCyxIf8lpjtz1zco2g=@grinchat.mw <br />
 **Grin++ Telegram group** -  https://t.me/GrinPP Grin ++ questions? Ask here. <br />
 **GRIM WALLET Telegram group** -  https://t.me/grim_app  <br />
+**Goblin wallet, mobile wallet with nostr pay (npub) and Tor support** - https://goblin.st/  <br />
 **Grin Ironbelly Telegram group**  -https://t.me/ironbelly - IronBelly questions? Ask here. <br />
+**GrinSight Light wallet [experimental]** - https://github.com/DanilaGrinRus/GrinSight <br />
 **Grinventions Telegram channel:** - https://t.me/grinventions Building MimbleWimble Python implementation <br />
 **MW Fediverere:** -  https://mw.social/timeline/local <br />
 **Grin Reddit** -  https://www.reddit.com/r/GRIN/ <br />
@@ -66,7 +78,7 @@
 ------------------------------------------------------------------------------------------------
 **GrinNodeTookit** - https://github.com/noobvie/Grin-Node-Toolkit - Semi automatically setup grin node servers, backup Archive snapshots etc. <br />
 **GrinVention** - https://github.com/grinventions/ - Python implementation for mimblewimble under construction <br />
-**AwesomeGrin** - https://github.com/quentinlesceller/awesome-grin - A curated list of Grin services, softwares and tools. [Testnet faucet]([url](https://github.com/quentinlesceller/awesome-grin#faucet))!  
+**AwesomeGrin** - https://github.com/quentinlesceller/awesome-grin - A curated list of Grin services, software and tools. [Testnet faucet]([url](https://github.com/quentinlesceller/awesome-grin#faucet))!  
 **Grin-recovery** https://github.com/Anynomouss/grin_recovery - A Python based Grin wallet recovery script, capable of testing 40.000 passwords/second. <br />
 **Grin Mail** - https://github.com/aixinrock/grinmail/ - Automatically handle transaction slates comming and going via email <br />
 ob/main/README-en.md - Automatically send and receive transactions via email (last commit 05-07-2021). <br />
