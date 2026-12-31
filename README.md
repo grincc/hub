@@ -3,24 +3,38 @@
 
 **Main Website** - https://grin.mw/ <br />
 **Forum** - https://forum.grin.mw/ <br />
+**Documentation page** - https://docs.grin.mw/ <br />
 **Github** - https://github.com/mimblewimble/grin <br />
 **Grin Community Council site:** - https://grincc.mw/ <br />
 **Grin Community Council Github** - https://github.com/grincc/ <br />
 **Grin Hub, links, exchanges, tools, everything** - https://github.com/grincc/hub <br />
-**World.grin node and ecosystem overview Dashboard** - https://world.grin.money <br />
+**Grin 'original' wallet user guide** - https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide <br /> 
 **BitcoinTalk Ann** - https://bitcointalk.org/index.php?topic=5090427.0 <br />
 **Wallet List** - https://github.com/mimblewimble/docs/wiki/Community-projects#wallets <br />
-**GRIM GUI wallet** - https://gri.mw/  <br />
-**Goblin wallet** - https://goblin.st/ <br />
+
+
+**Grin Ecosystem - block explorers, network dashboards**
+------------------------------------------------------------------------------------------------
+**World.grin node and ecosystem overview Dashboard** - https://world.grin.money <br />
 **Grinffindor, open tools, faucets etc.** - https://grinffindor.org/ <br />
 **GrinFail DNS seed liveliness checker** - https://grin.fail/ <br />
-**Grin 'original' wallet user guide** - https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide <br /> 
 **Grin Explorer:** -  https://github.com/mimblewimble/grin-explorer <br />
 **Grincoin Explorer:** - https://grincoin.org/  [[github](https://github.com/aglkm/grin-explorer)] <br />
 **Grin block explorer2** - http://107.175.127.117/mainnet/blocks <br />
 **Grin Explorer Token view** - https://grin.tokenview.com/en <br />
 **Grin scan money** - https://scan.grin.money/chart/block <br />
-**Documentation page** - https://docs.grin.mw/ <br />
+
+﻿**Grin Wallets**
+------------------------------------------------------------------------------------------------
+**grin-wallet command line only** - https://github.com/mimblewimble/grin-wallet <br />
+**GRIM GUI wallet** - https://gri.mw/  <br />
+**EasyGrin webwallet** - https://easygrin.org/  <br />
+**Goblin wallet, mobile wallet with nostr pay (npub) and Tor support** - https://goblin.st/  <br />
+**Grin++ Full node wallet in C++** - https://grinplusplus.github.io/ <br />
+**OrkoWallet [experimental]** - https://github.com/orkorepo/orkowallet-grin <br />
+**Grin Ironbelly Telegram group**  -https://t.me/ironbelly - Not maintained but works on iOS. <br />
+**GrinSight Light wallet [experimental]** - https://github.com/DanilaGrinRus/GrinSight <br />
+
 
 **List of Exchanges and Miner distributors**
 ------------------------------------------------------------------------------------------------
@@ -64,9 +78,6 @@
 **Grin community SimpleX server** - smp://O4SFdESc4kURMNYKc5uDS06p2oCyxIf8lpjtz1zco2g=@grinchat.mw <br />
 **Grin++ Telegram group** -  https://t.me/GrinPP Grin ++ questions? Ask here. <br />
 **GRIM WALLET Telegram group** -  https://t.me/grim_app  <br />
-**Goblin wallet, mobile wallet with nostr pay (npub) and Tor support** - https://goblin.st/  <br />
-**Grin Ironbelly Telegram group**  -https://t.me/ironbelly - IronBelly questions? Ask here. <br />
-**GrinSight Light wallet [experimental]** - https://github.com/DanilaGrinRus/GrinSight <br />
 **Grinventions Telegram channel:** - https://t.me/grinventions Building MimbleWimble Python implementation <br />
 **MW Fediverere:** -  https://mw.social/timeline/local <br />
 **Grin Reddit** -  https://www.reddit.com/r/GRIN/ <br />
