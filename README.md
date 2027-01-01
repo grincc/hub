@@ -17,6 +17,7 @@
 ------------------------------------------------------------------------------------------------
 **World.grin node and ecosystem overview Dashboard** - https://world.grin.money <br />
 **Grinffindor, open tools, faucets etc.** - https://grinffindor.org/ <br />
+**Grinnode.org provides an overview for all grin nodes and wallet out there** https://grinnode.org/
 **GrinFail DNS seed liveliness checker** - https://grin.fail/ <br />
 **Grin Explorer:** -  https://github.com/mimblewimble/grin-explorer <br />
 **Grincoin Explorer:** - https://grincoin.org/  [[github](https://github.com/aglkm/grin-explorer)] <br />
@@ -28,6 +29,7 @@
 ------------------------------------------------------------------------------------------------
 **grin-wallet command line only** - https://github.com/mimblewimble/grin-wallet <br />
 **GRIM GUI wallet** - https://gri.mw/  <br />
+**Run a full grin node + interactive dashboard and block explorer on Umbrel OS** - https://github.com/wiesche89/umbrel-community-app-store#installation-via-community-app-store <br />
 **EasyGrin webwallet** - https://easygrin.org/  <br />
 **Goblin wallet, mobile wallet with nostr pay (npub) and Tor support** - https://goblin.st/  <br />
 **Grin++ Full node wallet in C++** - https://grinplusplus.github.io/ <br />
